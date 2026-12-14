@@ -5,12 +5,12 @@ export const BRAND = { name: "LekhaLab", bn: "লেখাল্যাব", tagl
 export const CONTACT = {
   whatsapp: "8801725547713",
   whatsappDisplay: "+880 1725547713",
-  messenger: "",
+  messenger:"https://m.me/61597725833707" ,
   email: "lekhalab420@gmail.com",
   phone: "+880 1725547713",
   phoneHref: "tel:+8801725547713",
   address: "Dhaka, Bangladesh",
-  facebook: "https://www.facebook.com/share/1EEx9J6SMd/",
+  facebook: "https://www.facebook.com/61597725833707/",
 };
 
 export type ServiceItem = {
