@@ -37,7 +37,7 @@ export default function LoginForm() {
 
   return (
     <div className="mx-auto w-full max-w-md">
-      <div className="card p-7 md:p-9">
+      <div className="card p-5 sm:p-7 md:p-9">
         <div className="mb-6 flex rounded-xl bg-slate-100 p-1">
           {(["login", "register"] as const).map((m) => (
             <button key={m} onClick={() => { setMode(m); setError(""); }} className={`flex-1 rounded-lg py-2.5 text-sm font-bold transition ${mode === m ? "bg-white text-[#0b2545] shadow-sm" : "text-slate-500"}`}>

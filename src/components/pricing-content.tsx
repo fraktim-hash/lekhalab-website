@@ -47,8 +47,8 @@ export default function PricingContent({ packages }: { packages: PriceRow[] }) {
         </div>
 
         <div className="container-x mt-10">
-          <div className="flex flex-col items-center gap-5 rounded-2xl border border-dashed border-emerald-300 bg-emerald-50/60 p-8 text-center md:flex-row md:justify-between md:text-left">
-            <div className="flex items-start gap-4">
+          <div className="flex flex-col items-center gap-5 rounded-2xl border border-dashed border-emerald-300 bg-emerald-50/60 p-6 text-center sm:p-8 md:flex-row md:justify-between md:text-left">
+            <div className="flex flex-col items-center gap-4 md:flex-row md:items-start">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white text-emerald-700 shadow-sm"><MessageSquare className="h-5 w-5" /></span>
               <div>
                 <h3 className="text-lg font-bold text-[#0b2545]">{t("pricing.custom")}</h3>

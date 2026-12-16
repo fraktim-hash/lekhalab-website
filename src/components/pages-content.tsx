@@ -18,7 +18,7 @@ export function AboutContent() {
       <section className="section-pad">
         <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-start">
           <div>
-            <p className="text-lg leading-relaxed text-slate-700">{t("about.p1")}</p>
+            <p className="text-base leading-relaxed text-slate-700 sm:text-lg">{t("about.p1")}</p>
             <p className="mt-5 leading-relaxed text-muted">{t("about.p2")}</p>
             <div className="mt-8 rounded-2xl bg-emerald-50 p-6">
               <Target className="h-6 w-6 text-emerald-700" />
@@ -76,7 +76,7 @@ export function ContactContent() {
           ))}
         </div>
         <div className="container-x mt-10 grid gap-6 lg:grid-cols-2">
-          <div className="card p-7">
+          <div className="card p-6 sm:p-7">
             <Clock3 className="h-6 w-6 text-emerald-600" />
             <h2 className="mt-3 text-lg font-bold text-[#0b2545]">{t("contact.hours")}</h2>
             <p className="mt-2 text-sm text-muted">{t("contact.hoursVal")}</p>
@@ -86,7 +86,7 @@ export function ContactContent() {
               <Link href="/services#faq" className="btn btn-outline btn-sm">{t("contact.faqLink")}</Link>
             </div>
           </div>
-          <div className="rounded-2xl bg-[#0b2545] p-7 text-white">
+          <div className="rounded-2xl bg-[#0b2545] p-6 text-white sm:p-7">
             <h2 className="text-lg font-bold">{pick(lang, "ফ্রি কনসাল্টেশন নিন", "Get a free consultation")}</h2>
             <p className="mt-2 text-sm text-slate-300">{pick(lang, "আপনার কাজের ধরন ও ডেডলাইন নিয়ে আলোচনা করুন — কোনো চার্জ নেই।", "Tell us about your task and deadline — no charge, no obligation.")}</p>
             <a href={`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent("Hi LekhaLab, I want a free consultation.")}`} target="_blank" rel="noreferrer" className="btn btn-primary mt-6"><MessageCircle className="h-4 w-4" /> WhatsApp</a>
@@ -184,12 +184,12 @@ export function LegalContent({ type }: { type: "terms" | "privacy" | "refund" })
     <section className="section-pad">
       <div className="container-x max-w-4xl">
         <Link href="/" className="text-sm font-semibold text-emerald-700 hover:underline">← {pick(lang, "হোমে ফিরে যান", "Back to home")}</Link>
-        <h1 className="mt-6 text-4xl font-extrabold text-[#0b2545]">{data.title}</h1>
+        <h1 className="mt-6 text-3xl font-extrabold text-[#0b2545] sm:text-4xl">{data.title}</h1>
         <p className="mt-2 text-xs text-slate-500">{pick(lang, "সর্বশেষ আপডেট", "Last updated")}: 01 Jan 2026</p>
-        <p className="mt-6 text-lg leading-relaxed text-slate-700">{data.intro}</p>
+        <p className="mt-6 text-base leading-relaxed text-slate-700 sm:text-lg">{data.intro}</p>
         <div className="mt-8 space-y-5">
           {data.sections.map(([heading, body]) => (
-            <div key={heading} className="card p-6">
+            <div key={heading} className="card p-5 sm:p-6">
               <h2 className="flex items-center gap-2 text-lg font-bold text-[#0b2545]"><CheckCircle2 className="h-5 w-5 text-emerald-600" />{heading}</h2>
               <p className="mt-3 leading-relaxed text-muted">{body}</p>
             </div>

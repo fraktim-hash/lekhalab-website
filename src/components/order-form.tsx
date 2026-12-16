@@ -79,14 +79,14 @@ export default function OrderForm() {
 
   if (orderCode) {
     return (
-      <div className="card mx-auto max-w-2xl p-8 text-center md:p-12">
+      <div className="card mx-auto max-w-2xl p-6 text-center sm:p-8 md:p-12">
         <span className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-emerald-100 text-emerald-700"><CheckCircle2 className="h-8 w-8" /></span>
         <h2 className="mt-6 text-2xl font-extrabold text-[#0b2545]">{t("order.success")}</h2>
         <p className="mt-3 text-sm leading-relaxed text-muted">{t("order.successDesc")}</p>
         <div className="mt-7 rounded-xl border-2 border-dashed border-emerald-300 bg-emerald-50 p-5">
           <p className="text-xs font-semibold uppercase tracking-wide text-emerald-800">{t("dash.orderId")}</p>
           <div className="mt-2 flex items-center justify-center gap-3">
-            <span className="text-2xl font-extrabold tracking-wide text-[#0b2545]">{orderCode}</span>
+            <span className="break-all text-xl font-extrabold tracking-wide text-[#0b2545] sm:text-2xl">{orderCode}</span>
             <button type="button" onClick={() => { navigator.clipboard.writeText(orderCode); setCopied(true); }} className="rounded-lg bg-white p-2 text-emerald-700 shadow-sm" aria-label="Copy"><Check className="h-4 w-4" /></button>
           </div>
           {copied && <p className="mt-1 text-xs text-emerald-700">{t("common.copied")}</p>}
@@ -102,7 +102,7 @@ export default function OrderForm() {
 
   return (
     <form onSubmit={submit} className="grid gap-6 lg:grid-cols-[1.4fr_.9fr]">
-      <div className="card p-6 md:p-8">
+      <div className="card p-5 sm:p-6 md:p-8">
         <div className="grid gap-5 sm:grid-cols-2">
           <Field label={t("order.name")} error={errors.name}>
             <input className="input" value={form.name} onChange={(e) => update("name", e.target.value)} placeholder={pick(lang, "আপনার পুরো নাম", "Your full name")} />
@@ -119,8 +119,8 @@ export default function OrderForm() {
               {SERVICE_OPTIONS.map((s) => <option key={s.value} value={s.value}>{pick(lang, s.bn, s.en)}</option>)}
             </select>
           </Field>
-          <Field label={t("order.topic")} error={errors.topic}>
-            <input className="input sm:col-span-2" value={form.topic} onChange={(e) => update("topic", e.target.value)} placeholder={pick(lang, "যেমন: গ্রাহক সন্তুষ্টি ও loyalty", "e.g. Customer satisfaction & loyalty")} />
+          <Field label={t("order.topic")} error={errors.topic} className="sm:col-span-2">
+            <input className="input" value={form.topic} onChange={(e) => update("topic", e.target.value)} placeholder={pick(lang, "যেমন: গ্রাহক সন্তুষ্টি ও loyalty", "e.g. Customer satisfaction & loyalty")} />
           </Field>
           <Field label={t("order.deadline")} error={errors.deadline}>
             <input type="date" className="input" min={new Date().toISOString().slice(0, 10)} value={form.deadline} onChange={(e) => update("deadline", e.target.value)} />
@@ -185,9 +185,9 @@ export default function OrderForm() {
   );
 }
 
-function Field({ label, error, children }: { label: string; error?: string; children: ReactNode }) {
+function Field({ label, error, className = "", children }: { label: string; error?: string; className?: string; children: ReactNode }) {
   return (
-    <label className="block">
+    <label className={`block ${className}`}>
       <span className="label">{label} <span className="text-red-500">*</span></span>
       {children}
       {error && <span className="field-error">{error}</span>}

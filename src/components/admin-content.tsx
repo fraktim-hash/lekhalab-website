@@ -102,9 +102,9 @@ export default function AdminContent() {
   ] as const;
 
   return (
-    <div className="container-x py-10">
+    <div className="container-x py-8 md:py-10">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <div><span className="eyebrow">LekhaLab</span><h1 className="mt-2 text-3xl font-extrabold text-[#0b2545]">{t("admin.title")}</h1></div>
+        <div><span className="eyebrow">LekhaLab</span><h1 className="mt-2 text-2xl font-extrabold text-[#0b2545] sm:text-3xl">{t("admin.title")}</h1></div>
         <button onClick={refresh} className="btn btn-outline btn-sm"><RefreshCw className="h-4 w-4" />{pick(lang, "রিফ্রেশ", "Refresh")}</button>
       </div>
       {notice && <div onClick={() => setNotice("")} className="mt-5 cursor-pointer rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-800">{notice} ✕</div>}
@@ -124,7 +124,7 @@ export default function AdminContent() {
 
       {(tab === "overview" || tab === "orders") && (
         <div className="mt-6 grid gap-6 lg:grid-cols-[340px_1fr]">
-          <aside className="card max-h-[700px] overflow-y-auto">
+          <aside className="card max-h-[420px] overflow-y-auto lg:max-h-[700px]">
             <div className="sticky top-0 z-10 border-b border-slate-100 bg-white px-4 py-3 text-sm font-bold">{t("admin.allOrders")}</div>
             {orders.length === 0 && <p className="p-4 text-sm text-muted">{t("admin.noOrders")}</p>}
             {orders.map((o) => (

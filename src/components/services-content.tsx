@@ -24,9 +24,9 @@ export default function ServicesContent() {
         {SERVICES.map((s, idx) => {
           const Icon = iconMap[s.icon];
           return (
-            <section key={s.slug} id={s.slug} className="mb-14 scroll-mt-24 last:mb-0">
+            <section key={s.slug} id={s.slug} className="mb-10 scroll-mt-24 last:mb-0 md:mb-14">
               <div className={`card overflow-hidden lg:grid lg:grid-cols-[.9fr_1.1fr] ${idx % 2 ? "lg:[&>*:first-child]:order-2" : ""}`}>
-                <div className="relative overflow-hidden bg-gradient-to-br from-[#0b2545] to-[#115e59] p-8 text-white md:p-10">
+                <div className="relative overflow-hidden bg-gradient-to-br from-[#0b2545] to-[#115e59] p-6 text-white sm:p-8 md:p-10">
                   <div className="hero-grid absolute inset-0 opacity-40" />
                   <div className="relative">
                     <span className="grid h-14 w-14 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/20"><Icon className="h-7 w-7 text-emerald-300" /></span>
@@ -42,7 +42,7 @@ export default function ServicesContent() {
                     </div>
                   </div>
                 </div>
-                <div className="p-8 md:p-10">
+                <div className="p-6 sm:p-8 md:p-10">
                   <h3 className="text-base font-bold text-[#0b2545]">{pick(lang, "এই সার্ভিসে যা যা করা হয়", "What's included")}</h3>
                   <ul className="mt-5 space-y-3">
                     {s.details[lang].map((d) => (
@@ -61,7 +61,7 @@ export default function ServicesContent() {
           );
         })}
 
-        <div className="mt-14 rounded-2xl bg-slate-50 p-8 text-center">
+        <div className="mt-10 rounded-2xl bg-slate-50 p-6 text-center sm:p-8 md:mt-14">
           <h3 className="text-xl font-bold text-[#0b2545]">{t("pricing.custom")}</h3>
           <p className="mt-2 text-sm text-muted">{t("pricing.customDesc")}</p>
           <Link href="/contact" className="btn btn-navy mt-5">{t("pricing.customBtn")} <ArrowRight className="h-4 w-4" /></Link>

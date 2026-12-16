@@ -98,11 +98,11 @@ export default function DashboardContent() {
   const payKey = (s: string) => `dash.pay.${s}`;
 
   return (
-    <div className="container-x py-10">
+    <div className="container-x py-8 md:py-10">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <span className="eyebrow">{t("nav.dashboard")}</span>
-          <h1 className="mt-2 text-3xl font-extrabold text-[#0b2545]">{t("dash.title")}</h1>
+          <h1 className="mt-2 text-2xl font-extrabold text-[#0b2545] sm:text-3xl">{t("dash.title")}</h1>
           {name && <p className="mt-1 text-sm text-muted">{t("dash.welcome")}, {name}!</p>}
         </div>
         <Link href="/order" className="btn btn-primary btn-sm"><Plus className="h-4 w-4" />{t("dash.newOrder")}</Link>
@@ -145,7 +145,7 @@ export default function DashboardContent() {
                     </div>
                     <p className="mt-1 text-sm text-muted">{serviceLabel(detail.order.service, lang)} · {detail.order.topic}</p>
                   </div>
-                  <div className="text-right text-xs text-slate-500">
+                  <div className="text-xs text-slate-500 sm:text-right">
                     <p>{t("dash.deadline")}: <b className="text-[#0b2545]">{detail.order.deadline}</b></p>
                     <p className="mt-1">{t("common.date")}: {new Date(detail.order.createdAt).toLocaleDateString()}</p>
                   </div>

@@ -46,8 +46,8 @@ export default function HomeContent() {
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-300 md:text-lg">{t("hero.desc")}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/order" className="btn btn-primary !px-6 !py-3.5">{t("nav.order")} <ArrowRight className="h-4 w-4" /></Link>
-              <a href={`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(pick(lang, "আমি ফ্রি কনসাল্টেশন চাই।", "I'd like a free consultation."))}`} target="_blank" rel="noreferrer" className="btn btn-light !px-6 !py-3.5"><Headphones className="h-4 w-4 text-emerald-700" /> {t("common.freeConsult")}</a>
+              <Link href="/order" className="btn btn-primary w-full !px-6 !py-3.5 sm:w-auto">{t("nav.order")} <ArrowRight className="h-4 w-4" /></Link>
+              <a href={`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(pick(lang, "আমি ফ্রি কনসাল্টেশন চাই।", "I'd like a free consultation."))}`} target="_blank" rel="noreferrer" className="btn btn-light w-full !px-6 !py-3.5 sm:w-auto"><Headphones className="h-4 w-4 text-emerald-700" /> {t("common.freeConsult")}</a>
             </div>
             <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-300">
               {[t("hero.point1"), t("hero.point2"), t("hero.point3")].map((p) => (
@@ -133,8 +133,8 @@ export default function HomeContent() {
             <span className="eyebrow">{t("how.eyebrow")}</span>
             <h2 className="h-section mt-3">{t("how.title")}</h2>
           </div>
-          <div className="relative mt-12 grid gap-6 md:grid-cols-4">
-            <div className="absolute left-0 right-0 top-9 hidden h-px bg-gradient-to-r from-emerald-200 via-emerald-400 to-emerald-200 md:block" />
+          <div className="relative mt-12 grid gap-10 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
+            <div className="absolute left-0 right-0 top-9 hidden h-px bg-gradient-to-r from-emerald-200 via-emerald-400 to-emerald-200 lg:block" />
             {[
               { n: "01", icon: FileText, d: t("how.s1"), x: t("how.s1d") },
               { n: "02", icon: CheckCircle2, d: t("how.s2"), x: t("how.s2d") },
@@ -195,7 +195,7 @@ export default function HomeContent() {
               {t("reviews.empty")}
             </div>
           ) : (
-            <div className="mt-10 grid gap-5 md:grid-cols-3">
+            <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {reviews.slice(0, 6).map((r) => (
                 <div key={r.id} className="rounded-2xl bg-white p-6 shadow-lg">
                   <div className="flex gap-0.5 text-amber-400">{Array.from({ length: r.rating }).map((_, i) => <Star key={i} className="h-4 w-4 fill-current" />)}</div>
@@ -223,7 +223,7 @@ export default function HomeContent() {
           <div className="space-y-3">
             {FAQS.map((f, i) => (
               <div key={i} className="card overflow-hidden">
-                <button onClick={() => setFaqOpen(faqOpen === i ? null : i)} className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-[#0b2545]">
+                <button onClick={() => setFaqOpen(faqOpen === i ? null : i)} className="flex w-full items-center justify-between gap-4 px-4 py-4 text-left font-semibold sm:px-5 text-[#0b2545]">
                   {pick(lang, f.q.bn, f.q.en)}
                   <ChevronDown className={`h-5 w-5 shrink-0 text-emerald-600 transition-transform ${faqOpen === i ? "rotate-180" : ""}`} />
                 </button>
@@ -237,7 +237,7 @@ export default function HomeContent() {
       {/* CTA */}
       <section className="pb-16 pt-2">
         <div className="container-x">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#0b2545] to-[#115e59] px-6 py-12 text-center text-white md:px-12">
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#0b2545] to-[#115e59] px-5 py-10 sm:px-6 sm:py-12 text-center text-white md:px-12">
             <div className="hero-grid absolute inset-0 opacity-40" />
             <div className="relative">
               <h2 className="text-2xl font-bold md:text-3xl">{t("cta.title")}</h2>
