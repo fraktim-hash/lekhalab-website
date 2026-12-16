@@ -141,7 +141,7 @@ export function LegalContent({ type }: { type: "terms" | "privacy" | "refund" })
         ["কাজ শুরু হওয়ার আগে", "অর্ডার কনফার্মেশনের ২৪ ঘণ্টার মধ্যে বা কাজ শুরু হওয়ার আগে বাতিল করলে ১০০% রিফান্ড দেওয়া হয়।"],
         ["কাজ শুরু হওয়ার পরে", "কাজের অগ্রগতির ভিত্তিতে আংশিক রিফান্ড বিবেচনা করা হয়। যে পরিমাণ কাজ সম্পন্ন হয়েছে তা কাটা হবে।"],
         ["আমাদের দোষে দেরি", "আমাদের কারণে ডেডলাইন অতিক্রম হলে আপনি সম্পূর্ণ রিফান্ড বা বিনামূল্যে এক্সটেনশন চাইতে পারেন।"],
-        ["রিফান্ড পদ্ধতি", "hello@lekhalab.com এ ইমেইল বা WhatsApp করে অর্ডার আইডিসহ অনুরোধ করুন। যাচাইয়ের পর ৫–৭ কর্মদিবসের মধ্যে একই পেমেন্ট মাধ্যমে রিফান্ড করা হয়।"],
+        ["রিফান্ড পদ্ধতি", `${CONTACT.email} এ ইমেইল বা WhatsApp করে অর্ডার আইডিসহ অনুরোধ করুন। যাচাইয়ের পর ৫–৭ কর্মদিবসের মধ্যে একই পেমেন্ট মাধ্যমে রিফান্ড করা হয়।`],
       ],
     },
   };
@@ -175,7 +175,7 @@ export function LegalContent({ type }: { type: "terms" | "privacy" | "refund" })
         ["Before work starts", "Cancel within 24 hours of order confirmation or before work begins for a 100% refund."],
         ["After work starts", "Partial refunds are considered based on progress. The completed portion is deducted."],
         ["Delays on our side", "If we miss the deadline due to our fault, you can request a full refund or a free extension."],
-        ["How to request", "Email hello@lekhalab.com or message us on WhatsApp with your order ID. Refunds are processed within 5–7 business days via the original payment method."],
+        ["How to request", `Email ${CONTACT.email} or message us on WhatsApp with your order ID. Refunds are processed within 5–7 business days via the original payment method.`],
       ],
     },
   };

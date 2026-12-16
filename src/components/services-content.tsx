@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ArrowRight, BarChart3, BookOpenCheck, Check, FileText, Network } from "lucide-react";
 import { useI18n, pick } from "@/lib/i18n";
-import { SERVICES } from "@/lib/content";
+import { CONTACT, SERVICES } from "@/lib/content";
 
 const iconMap = { file: FileText, chart: BarChart3, network: Network, book: BookOpenCheck };
 
@@ -53,7 +53,7 @@ export default function ServicesContent() {
                   </ul>
                   <div className="mt-8 flex flex-wrap gap-3">
                     <Link href={`/order?service=${s.slug}`} className="btn btn-primary btn-sm">{t("nav.order")} <ArrowRight className="h-4 w-4" /></Link>
-                    <a href={`https://wa.me/8801712345678?text=${encodeURIComponent(pick(lang, `আমি ${s.title.bn} সার্ভিস সম্পর্কে জানতে চাই।`, `I'd like to know more about ${s.title.en}.`))}`} target="_blank" rel="noreferrer" className="btn btn-outline btn-sm">{t("common.freeConsult")}</a>
+                    <a href={`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(pick(lang, `আমি ${s.title.bn} সার্ভিস সম্পর্কে জানতে চাই।`, `I'd like to know more about ${s.title.en}.`))}`} target="_blank" rel="noreferrer" className="btn btn-outline btn-sm">{t("common.freeConsult")}</a>
                   </div>
                 </div>
               </div>

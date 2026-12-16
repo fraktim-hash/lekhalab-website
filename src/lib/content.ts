@@ -3,12 +3,12 @@ export const ADMIN_DEMO = { email: "admin@lekhalab.com", password: "Admin@12345"
 export const BRAND = { name: "LekhaLab", bn: "লেখাল্যাব", tagline: "Academic & Research Support" };
 
 export const CONTACT = {
-  whatsapp: "8801725547713",
-  whatsappDisplay: "+880 1725547713",
+  whatsapp: "8801581679496",
+  whatsappDisplay: "+880 1581679496",
   messenger:"https://m.me/61597725833707" ,
-  email: "lekhalab420@gmail.com",
-  phone: "+880 1725547713",
-  phoneHref: "tel:+8801725547713",
+  email: "lekhalabbd@gmail.com",
+  phone: "+880 1581679496",
+  phoneHref: "tel:+8801581679496",
   address: "Dhaka, Bangladesh",
   facebook: "https://www.facebook.com/61597725833707/",
 };
